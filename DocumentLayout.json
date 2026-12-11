@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gchar\\source\\repos\\Advanced_Report\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2CADC7B0-2F0D-96B3-AED1-512F061454A3}|Advanced_Report.rptproj|C:\\Users\\gchar\\source\\repos\\Advanced_Report\\AdvancedReport.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}",
+      "RelativeMoniker": "D:0:0:{2CADC7B0-2F0D-96B3-AED1-512F061454A3}|Advanced_Report.rptproj|solutionrelative:AdvancedReport.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdvancedReport.rdl [Design]",
+              "DocumentMoniker": "C:\\Users\\gchar\\source\\repos\\Advanced_Report\\AdvancedReport.rdl",
+              "RelativeDocumentMoniker": "AdvancedReport.rdl",
+              "ToolTip": "C:\\Users\\gchar\\source\\repos\\Advanced_Report\\AdvancedReport.rdl [Design]",
+              "RelativeToolTip": "AdvancedReport.rdl [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-07T18:04:25.351Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
